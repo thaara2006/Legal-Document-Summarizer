@@ -1,0 +1,26 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environments
+venv/
+backend/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Trained model (hosted on Hugging Face)
+fine_tuned_legal_model/
+
+# Training checkpoints
+training_results/checkpoint-*/
+
+# Node dependencies and build output
+node_modules/
+dist/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
