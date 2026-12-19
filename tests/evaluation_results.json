@@ -1,0 +1,21 @@
+{
+    "rouge1": 0.2032,
+    "rouge2": 0.0887,
+    "rougeL": 0.1354,
+    "rougeLsum": 0.1841,
+    "num_test_samples": 10,
+    "dataset": "IN-Abs",
+    "total_input_words": 41005,
+    "total_output_words": 729,
+    "average_input_words": 4100.5,
+    "average_output_words": 72.9,
+    "compression_ratio": 0.0178,
+    "compression_percentage": 98.22,
+    "total_inference_time_seconds": 53.3539,
+    "average_inference_time_seconds": 5.3354,
+    "total_parameters": 305510400,
+    "trainable_parameters": 305510400,
+    "model_size_mb": 1170.26,
+    "device": "cpu",
+    "model_path": "./fine_tuned_legal_model"
+}
